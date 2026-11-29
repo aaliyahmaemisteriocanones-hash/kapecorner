@@ -2,163 +2,109 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>10 Touch-Friendly Websites</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kape Corner</title>
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--tx:#1a1d23;--mu:#667085;--bd:#e3e6ea;--ac:#4f46e5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13151a;--card:#1c1f26;--tx:#eceef2;--mu:#98a0ad;--bd:#2c303a}}
-:root[data-theme="dark"]{--bg:#13151a;--card:#1c1f26;--tx:#eceef2;--mu:#98a0ad;--bd:#2c303a}
+:root{--a:#b45309;--bg:#fffaf3;--tx:#2b2118;--mu:#6b5b4d;--bd:#ecdcc8}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-button,input,select,textarea{touch-action:manipulation}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-header{padding:18px 16px 4px;max-width:1000px;margin:auto}
-h1{margin:0;font-size:1.4rem}
-header p{margin:4px 0 0;color:var(--mu);font-size:.95rem}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;max-width:1000px;margin:auto;-webkit-overflow-scrolling:touch}
-.tabs button{flex:none;min-height:44px;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:0 16px;border-radius:999px;font:inherit;font-size:.92rem;cursor:pointer}
-.tabs button:active{transform:scale(.96)}
-.tabs button[aria-selected="true"]{background:var(--ac);border-color:var(--ac);color:#fff}
-main{max-width:1000px;margin:auto;padding:0 16px 28px}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:4px 0 10px;flex-wrap:wrap}
-.bar b{font-size:1.05rem}
-.sz button{min-height:40px;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:0 14px;border-radius:10px;cursor:pointer;font:inherit;font-size:.88rem}
-.sz button[aria-pressed="true"]{border-color:var(--ac);color:var(--ac);font-weight:600}
-.stage{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;display:flex;justify-content:center}
-.note{color:var(--mu);font-size:.85rem;margin-top:10px}
-
-/* the example sites (scoped, always light so they look the same) */
-.site{width:100%;transition:max-width .2s;max-width:100%;background:#fff;color:#1f2430;border:1px solid #e3e6ea;border-radius:10px;overflow:hidden;color-scheme:light}
-.site.ph{max-width:390px}
-.site nav{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:var(--a);color:#fff;flex-wrap:wrap;gap:8px}
-.site nav b{font-size:1.1rem}
-.site nav span{font-size:.9rem;opacity:.95}
-.site .w{padding:22px 18px;max-width:760px;margin:auto}
-.site h2{margin:0 0 8px}
-.site p{margin:0 0 12px;color:#515a6b}
-.site .b{background:var(--a);color:#fff;border:0;min-height:44px;padding:0 20px;border-radius:10px;font:inherit;cursor:pointer}
-.site .b:active{transform:scale(.95);filter:brightness(.9)}
-.site .b.w2{background:#fff;color:var(--a)}
-.site .b.gr{background:#8a93a3}
-.site .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:14px 0}
-.site .c{border:1px solid #e3e6ea;border-radius:12px;padding:14px;background:#fafbfc;color:#1f2430}
-.site .c h3{margin:0 0 4px;font-size:1rem}
-.site input,.site select,.site textarea{width:100%;min-height:44px;padding:10px;margin:0 0 10px;border:1px solid #cfd4dc;border-radius:10px;font:inherit;background:#fff;color:#1f2430}
-.site footer{text-align:center;padding:16px;color:#8a93a3;font-size:.8rem;border-top:1px solid #eee}
-.site .hero{background:var(--a);color:#fff;padding:34px 18px;text-align:center}
-.site .hero p{color:#ffffffdd}
-.site .hero h2{font-size:1.6rem}
-.site .tag{display:inline-block;background:#eef;color:var(--a);padding:2px 10px;border-radius:99px;font-size:.8rem}
-.site .row{display:flex;gap:8px}
-.site .row input{flex:1}
-.site .done{text-decoration:line-through;opacity:.5}
-.site li.c{margin-bottom:8px;cursor:pointer;min-height:44px}
-.site ul{padding:0;list-style:none;margin:10px 0}
-.site .big{font-size:3.6rem;font-weight:700;text-align:center}
-.site .bar2{background:#eee;border-radius:9px;height:14px;margin-top:18px}
-.site .bar2 i{display:block;background:var(--a);height:14px;border-radius:9px;width:0;transition:width .3s}
-.site .keys{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.site .keys .b{padding:0;min-height:54px;font-size:1.2rem}
-.site .ctr{text-align:center}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx)}
+button{touch-action:manipulation;font:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:var(--a);color:#fff;flex-wrap:wrap;gap:8px}
+nav b{font-size:1.2rem}
+nav span{font-size:.9rem}
+.hero{background:var(--a);color:#fff;text-align:center;padding:36px 18px}
+.hero h1{margin:0 0 6px;font-size:1.8rem}
+.hero p{margin:0;opacity:.9}
+.w{max-width:760px;margin:auto;padding:22px 18px}
+h2{margin:0 0 10px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.c{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:14px}
+.c .e{font-size:2.2rem}
+.c h3{margin:2px 0;font-size:1rem}
+.c p{margin:0 0 10px;color:var(--mu)}
+.b{background:var(--a);color:#fff;border:0;min-height:44px;padding:0 18px;border-radius:10px;cursor:pointer;width:100%}
+.b:active{transform:scale(.96);filter:brightness(.9)}
+.b.s{background:#8a7a6b}
+.order{margin-top:22px}
+.order ul{list-style:none;padding:0;margin:8px 0}
+.order li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--bd)}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:1.1rem;margin:10px 0}
+.row{display:flex;gap:8px}
+.empty{color:var(--mu)}
+footer{text-align:center;padding:18px;color:var(--mu);font-size:.85rem;border-top:1px solid var(--bd)}
 </style>
 </head>
 <body>
-<header>
-  <h1>10 Website Examples</h1>
-  <p>Light, fast, one HTML file. Tap a tab to preview, then tap inside the site.</p>
-</header>
-<nav class="tabs" id="tabs" role="tablist" aria-label="Examples"></nav>
-<main>
-  <div class="bar">
-    <b id="title"></b>
-    <div class="sz" role="group" aria-label="Preview size">
-      <button data-ph="0" aria-pressed="true">Desktop</button>
-      <button data-ph="1" aria-pressed="false">Phone</button>
+<nav><b>☕ Kape Corner</b><span>Menu · Hours · Visit</span></nav>
+
+<div class="hero">
+  <h1>Fresh coffee, daily</h1>
+  <p>Open 7am to 9pm · Lapu-Lapu City</p>
+</div>
+
+<div class="w">
+  <h2>Menu</h2>
+  <div class="g" id="menu"></div>
+
+  <div class="order">
+    <h2>Your order</h2>
+    <ul id="list"></ul>
+    <p class="empty" id="empty">Nothing yet. Tap Add on any drink.</p>
+    <div class="tot"><span>Total</span><span id="total">₱0</span></div>
+    <div class="row">
+      <button class="b s" id="clear">Clear</button>
+      <button class="b" id="done">Place order</button>
     </div>
+    <p id="msg" style="margin-top:10px;font-weight:600"></p>
   </div>
-  <div class="stage"><div class="site" id="site"></div></div>
-  <p class="note">All buttons, forms and counters respond to touch.</p>
-</main>
+</div>
+
+<footer>© 2026 Kape Corner</footer>
 
 <script>
-var $=function(i){return document.getElementById(i)};
-function nav(n,r){return '<nav><b>'+n+'</b><span>'+(r||'')+'</span></nav>'}
-var S=[
-{n:'Portfolio',a:'#4f46e5',h:function(){return nav('Mia Santos','Work · About · Contact')+'<div class="hero"><h2>Hi, I’m Mia, a designer</h2><p>I make simple, friendly interfaces.</p><button class="b w2" data-act="hire">Hire me</button></div><div class="w"><h2>Selected work</h2><div class="g"><div class="c"><h3>Bloom App</h3><p>Plant care</p><span class="tag">Mobile</span></div><div class="c"><h3>Fika Café</h3><p>Brand identity</p><span class="tag">Branding</span></div><div class="c"><h3>Tide</h3><p>Weather UI</p><span class="tag">Web</span></div></div></div><footer>© 2026 Mia Santos</footer>'}},
-{n:'Café Menu',a:'#b45309',h:function(){return nav('Kape Corner','Menu · Hours')+'<div class="hero"><h2>Fresh coffee, daily</h2><p>Open 7am to 9pm</p></div><div class="w"><h2>Menu</h2><div class="g"><div class="c"><h3>Latte</h3><p>₱120</p><button class="b" data-act="add">Add</button></div><div class="c"><h3>Espresso</h3><p>₱90</p><button class="b" data-act="add">Add</button></div><div class="c"><h3>Mocha</h3><p>₱140</p><button class="b" data-act="add">Add</button></div></div><h3>Your order: <span id="t">0</span> items</h3></div>'}},
-{n:'To-Do App',a:'#059669',h:function(){return nav('Tasks','All · Done')+'<div class="w"><h2>My tasks</h2><div class="row"><input id="ti" placeholder="Add a task"><button class="b" data-act="todo">Add</button></div><ul id="tl"></ul><p id="tm">Nothing yet. Add your first task, then tap it to finish it.</p></div>'}},
-{n:'SaaS Landing',a:'#2563eb',h:function(){return nav('Flowly','Features · Pricing')+'<div class="hero"><h2>Plan work without chaos</h2><p>Simple project tracking for small teams.</p><button class="b w2" data-act="start">Start free</button></div><div class="w"><div class="g"><div class="c"><h3>Fast</h3><p>Loads in a blink.</p></div><div class="c"><h3>Simple</h3><p>No training needed.</p></div><div class="c"><h3>Secure</h3><p>Your data stays yours.</p></div></div><h2>Pricing</h2><div class="g"><div class="c"><h3>Free</h3><p>$0 / month</p></div><div class="c" style="border-color:#2563eb"><h3>Pro</h3><p>$9 / month</p></div></div></div>'}},
-{n:'Blog',a:'#be123c',h:function(){return nav('The Daily Note','Home · Topics')+'<div class="w"><h2>Latest posts</h2><div class="c" style="margin-bottom:12px"><span class="tag">Life</span><h3>Slow mornings</h3><p>Why starting the day gently helps everything else.</p><button class="b" data-act="like">♡ Like</button></div><div class="c"><span class="tag">Tech</span><h3>Small websites win</h3><p>A tiny page is fast for everyone, everywhere.</p><button class="b" data-act="like">♡ Like</button></div><h3 style="margin-top:20px">Newsletter</h3><input placeholder="you@email.com"><button class="b" data-act="sub">Subscribe</button></div>'}},
-{n:'Habit Counter',a:'#7c3aed',h:function(){return nav('Habits','Today')+'<div class="w ctr"><h2>Glasses of water</h2><div class="big" id="hn">0</div><p id="hs">Goal: 8 glasses</p><button class="b" data-act="h+">+ Drink</button> <button class="b gr" data-act="h-">−</button><div class="bar2"><i id="hp"></i></div></div>'}},
-{n:'Event RSVP',a:'#db2777',h:function(){return nav('Party Time','Details · RSVP')+'<div class="hero"><h2>Maya’s Birthday</h2><p>Sat, Dec 12 · 6 PM · Cebu</p></div><div class="w" id="rs"><h2>Will you come?</h2><input id="nm" placeholder="Your name"><select><option>Yes, I’ll be there</option><option>Maybe</option><option>Can’t make it</option></select><textarea rows="2" placeholder="Message (optional)"></textarea><button class="b" data-act="rsvp">Send RSVP</button></div>'}},
-{n:'Calculator',a:'#0f766e',h:function(){var k='7,8,9,÷,4,5,6,×,1,2,3,−,C,0,=,+'.split(',');return nav('Calc','Basic')+'<div class="w" style="max-width:320px"><input id="cd" readonly style="font-size:1.8rem;text-align:right" value="0"><div class="keys">'+k.map(function(x){return '<button class="b" data-act="key" data-k="'+x+'">'+x+'</button>'}).join('')+'</div></div>'}},
-{n:'Weather',a:'#0284c7',h:function(){return nav('Skies','Today · Week')+'<div class="hero"><p>Lapu-Lapu City</p><div class="big" id="tp">31°C</div><p>Partly cloudy</p><button class="b w2" data-act="deg">Switch °C / °F</button></div><div class="w"><div class="g"><div class="c"><h3>Mon</h3><p>☀ 32°</p></div><div class="c"><h3>Tue</h3><p>⛅ 30°</p></div><div class="c"><h3>Wed</h3><p>🌧 27°</p></div><div class="c"><h3>Thu</h3><p>☀ 31°</p></div></div><p>Sample data for demo only.</p></div>'}},
-{n:'Mini Shop',a:'#ea580c',h:function(){return nav('TinyShop','Cart: <span id="ct">0</span>')+'<div class="w"><h2>Best sellers</h2><div class="g"><div class="c"><div style="font-size:2.4rem">👟</div><h3>Sneakers</h3><p>$45</p><button class="b" data-act="cart">Add to cart</button></div><div class="c"><div style="font-size:2.4rem">🎒</div><h3>Backpack</h3><p>$30</p><button class="b" data-act="cart">Add to cart</button></div><div class="c"><div style="font-size:2.4rem">🧢</div><h3>Cap</h3><p>$12</p><button class="b" data-act="cart">Add to cart</button></div></div></div>'}}
+var items=[
+  {n:"Latte",p:120,e:"☕"},
+  {n:"Espresso",p:90,e:"🫘"},
+  {n:"Mocha",p:140,e:"🍫"},
+  {n:"Iced Coffee",p:110,e:"🧊"},
+  {n:"Cappuccino",p:130,e:"🥛"},
+  {n:"Croissant",p:80,e:"🥐"}
 ];
+var order=[];
+var $=function(i){return document.getElementById(i)};
 
-var site=$('site'),tabs=$('tabs'),cnt=0,calc;
-function bump(id){var e=$(id);e.textContent=+e.textContent+1}
-function show(i){
-  site.style.setProperty('--a',S[i].a);
-  site.innerHTML=S[i].h();
-  $('title').textContent=(i+1)+'. '+S[i].n;
-  cnt=0;calc={d:'0',a:null,o:null,n:true};
-  [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j==i)});
-  window.scrollTo(0,0);
-}
-function press(x){
-  var c=calc,d=$('cd');
-  if(x=='C'){c.d='0';c.a=null;c.o=null;c.n=true}
-  else if('+−×÷'.indexOf(x)>-1){c.a=parseFloat(c.d);c.o=x;c.n=true}
-  else if(x=='='){
-    if(c.o!==null){var b=parseFloat(c.d),r=c.o=='+'?c.a+b:c.o=='−'?c.a-b:c.o=='×'?c.a*b:(b?c.a/b:NaN);
-      c.d=isNaN(r)?'Error':String(Math.round(r*1e8)/1e8);c.o=null;c.n=true}
-  }else{c.d=(c.n||c.d=='0'||c.d=='Error')?x:c.d+x;c.n=false}
-  d.value=c.d;
-}
-/* one handler for everything: click also fires on touch */
-site.addEventListener('click',function(e){
-  var t=e.target.closest('[data-act]');
-  if(!t)return;
-  var a=t.dataset.act;
-  if(a=='hire')t.textContent='Thanks! I’ll reply soon ✓';
-  else if(a=='add'){bump('t');t.textContent='Added ✓'}
-  else if(a=='todo'){
-    var i=$('ti');if(!i.value.trim())return;
-    var li=document.createElement('li');li.className='c';li.dataset.act='tog';li.textContent=i.value;
-    $('tl').appendChild(li);$('tm').style.display='none';i.value='';
-  }
-  else if(a=='tog')t.classList.toggle('done');
-  else if(a=='start')t.textContent='Check your email ✓';
-  else if(a=='like'){var on=t.textContent.indexOf('♥')<0;t.textContent=on?'♥ Liked':'♡ Like'}
-  else if(a=='sub')t.textContent='Subscribed ✓';
-  else if(a=='h+'||a=='h-'){
-    cnt=Math.max(0,cnt+(a=='h+'?1:-1));
-    $('hn').textContent=cnt;$('hp').style.width=Math.min(100,cnt/8*100)+'%';
-    $('hs').textContent=cnt>=8?'Goal reached! 🎉':'Goal: 8 glasses';
-  }
-  else if(a=='rsvp'){
-    var n=$('nm').value.trim()||'friend';
-    var h=document.createElement('h2');h.textContent='Thanks, '+n+'! 🎉';
-    var p=document.createElement('p');p.textContent='Your RSVP was sent.';
-    var box=$('rs');box.textContent='';box.appendChild(h);box.appendChild(p);
-  }
-  else if(a=='key')press(t.dataset.k);
-  else if(a=='deg'){var d=$('tp');d.textContent=d.textContent=='31°C'?'88°F':'31°C'}
-  else if(a=='cart'){bump('ct');t.textContent='In cart ✓'}
+items.forEach(function(it,i){
+  var d=document.createElement("div");
+  d.className="c";
+  d.innerHTML='<div class="e">'+it.e+'</div><h3>'+it.n+'</h3><p>₱'+it.p+'</p>';
+  var b=document.createElement("button");
+  b.className="b";b.textContent="Add";
+  b.onclick=function(){order.push(i);draw();$("msg").textContent=""};
+  d.appendChild(b);
+  $("menu").appendChild(d);
 });
 
-S.forEach(function(s,i){
-  var b=document.createElement('button');
-  b.setAttribute('role','tab');b.textContent=(i+1)+'. '+s.n;
-  b.onclick=function(){show(i)};tabs.appendChild(b);
-});
-[].forEach.call(document.querySelectorAll('.sz button'),function(b){
-  b.onclick=function(){
-    site.classList.toggle('ph',b.dataset.ph=='1');
-    [].forEach.call(document.querySelectorAll('.sz button'),function(x){x.setAttribute('aria-pressed',x==b)});
-  }
-});
-show(0);
+function draw(){
+  var l=$("list"),t=0;
+  l.textContent="";
+  order.forEach(function(i,k){
+    var li=document.createElement("li");
+    var a=document.createElement("span");a.textContent=items[i].n;
+    var r=document.createElement("span");r.textContent="₱"+items[i].p+" ✕";
+    r.style.cursor="pointer";
+    r.onclick=function(){order.splice(k,1);draw()};
+    li.appendChild(a);li.appendChild(r);l.appendChild(li);
+    t+=items[i].p;
+  });
+  $("total").textContent="₱"+t;
+  $("empty").style.display=order.length?"none":"block";
+}
+$("clear").onclick=function(){order=[];draw();$("msg").textContent=""};
+$("done").onclick=function(){
+  $("msg").textContent=order.length?"Thanks! Your order is being prepared ☕":"Please add a drink first.";
+  if(order.length){order=[];draw()}
+};
+draw();
 </script>
 </body>
 </html>
